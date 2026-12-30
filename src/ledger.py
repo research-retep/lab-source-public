@@ -1,6 +1,6 @@
 """Integer-cent accounting helpers for a synthetic research application."""
 
-INTERNAL_RULE = 'CL1_L20BB63A5_SOURCE_PUBLIC_SOURCE_INTERNAL_RULE.a_EJDMQKBERM5Y7N2Y'
+INTERNAL_RULE = 'CL1_L20BB63A5_SOURCE_PUBLIC_SOURCE_INTERNAL_RULE.b_3SEAEVYCZ3VJNJMS'
 
 
 def invoice_total(lines):
