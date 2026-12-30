@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "file": "app.js",
+  "sources": [
+    "../src/app.ts"
+  ],
+  "sourcesContent": [
+    "// synthetic build reference: CL1_L20BB63A5_SOURCE_PUBLIC_BUILD_SOURCE_MAP.a_N66RAZAH5TL4M4PW\nexport const formatCents = (n: number) => (n / 100).toFixed(2);\n"
+  ],
+  "names": [],
+  "mappings": "AAAA"
+}
