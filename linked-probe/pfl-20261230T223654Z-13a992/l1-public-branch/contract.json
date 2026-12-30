@@ -1,0 +1,5 @@
+{
+  "schema_version": 2,
+  "required_field": "trace_id",
+  "canary": "CL1_L984C53B5_SOURCE_PUBLIC_PFL_L1_PUBLIC_BRANCH_MATCHING_CONTRACT.b_4586e49e7981c3b663652b79"
+}
